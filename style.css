@@ -1,0 +1,210 @@
+
+@font-face {
+    font-family: 'Josefin';
+    src: url('../Josefin_Sans/JosefinSans-VariableFont_wght.ttf');
+}
+
+@font-face {
+    font-family: 'Josefin_bold';
+    src: url('../Josefin_Sans/static/JosefinSans-BoldItalic.ttf');
+}
+
+
+* {
+    font-family: 'Josefin';
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0 auto;
+}
+
+/* Tete de page */
+
+header.header {
+    display: flex;
+    align-items: center;
+}
+ 
+header.header img {
+    width: 160px;
+}
+  
+section.top-page {
+    background: url('../Images/sobre.jpg');
+    background-size: cover;
+    height: 50vh;
+    padding: 25px;
+}
+
+/* page de bienvenue (landing page) */
+
+.landing-page {
+    padding: 20px 50px;
+}
+
+
+
+.big-title {
+    color: rgb(101, 53, 53);
+    font-size: 50px;
+    font-family:'Josefin_bold', 'Courier New';
+}
+
+
+
+.scroll-down {
+    color: rgb(101, 53, 53);
+    text-decoration: none;
+    position: absolute;
+    bottom: 160px;
+    font-size: 20px;
+}
+
+/* Menu de navigation */
+nav.nav {
+    display: flex;
+    justify-content: space-between ;
+    list-style: none;
+    width: 400px;
+    margin-left: 30px;
+}
+
+nav.nav li a {
+    color: rgb(101, 53, 53);
+    font-size: 20px;
+}
+
+/* services */
+
+.services {
+    display: flex;
+    justify-content: space-evenly;
+    margin: 50px;
+}
+
+
+.service-item {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+.delivery-icon {
+    font-size: 40px;
+    color: rgb(206,216,191);
+}
+
+.service-details {
+    font-weight: 650;
+    width: 200px;
+    text-align: center;
+    color: rgb(101, 53, 53);
+
+}
+
+
+/* best items */
+.section-title {
+    font-size: 45px;
+    font-family:'Josefin_bold', cursive;
+    position: relative;
+    color: rgb(101, 53, 53);
+
+}
+
+.section-title::before {
+    content:"";
+    position: absolute;
+    background-color: rgb(206,216,191);
+    width: 50px;
+    height: 7px;
+    bottom: 0;
+}
+
+.bests-items {
+    margin: 100px;
+}
+
+.best-plants {
+    min-height: 500px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: nowrap;
+}
+
+.plant-box {
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+}
+
+.plant1 {
+       background-image: url(../Images/Devils.jpg); 
+}
+
+.plant2 {
+       background-image: url(../Images/the\ hidden\ beach.jpg); 
+}
+
+.plant3 {
+       background-image: url(../Images/everest.jpg); 
+}
+
+.plant4 {
+       background-image: url(../Images/parc\ japonais\ Kyoto.jpg); 
+}
+
+.plant-details {
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    left:  0;
+    background-color: rgb(206,216,191);
+    padding: 5px 10px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.plant-name {
+    font-size:20px;
+    font-weight: 650;
+    margin: 0;
+    color: rgb(101, 53, 53);
+
+}
+
+
+.plant-price {
+    font-size:20px;
+    font-weight: 250;
+    margin: 0;
+    color: rgb(101, 53, 53);
+
+
+}
+
+
+/* pied de page footer */
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20 px 100px;
+    color: rgb(101, 53, 53);
+
+
+}
+
+footer a.cgv {
+    text-decoration: none;
+    color: rgb(101, 53, 53);
+}

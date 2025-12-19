@@ -1,0 +1,211 @@
+
+@font-face {
+    font-family: 'Josefin';
+    src: url('../Josefin_Sans/JosefinSans-VariableFont_wght.ttf');
+}
+
+@font-face {
+    font-family: 'Josefin_bold';
+    src: url('../Josefin_Sans/static/JosefinSans-BoldItalic.ttf');
+}
+
+
+* {
+    font-family: 'Josefin';
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0 auto;
+}
+
+/* Tete de page */
+
+header.header {
+    display: flex;
+    align-items: center;
+}
+ 
+header.header img {
+    width: 160px;
+}
+  
+section.top-page {
+    background: url('../Images/sobre.jpg');
+    background-size: cover;
+    padding: 25px;
+}
+
+/* page de bienvenue (landing page) */
+
+.landing-page {
+    padding: 20px 50px;
+}
+
+
+.big-title {
+    color: rgb(101, 53, 53);
+    font-size: 50px;
+    font-family:'Josefin_bold', cursive;
+}
+
+.sub-theme {
+    color: rgb(101, 53, 53);
+    font-family:'Josefin', cursive;
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+/* Auteur et date */
+.post-info {
+    display: flex;
+    justify-content: space-between;
+    color: rgb(101, 53, 53);
+    font-family:'Josefin', cursive;
+    font-size: 15px;
+    margin-top: 15px;
+}
+
+.post-info .author {
+    text-align: left;
+}
+
+.post-info .date {
+    text-align: right;
+}
+
+
+/* Menu de navigation */
+nav.nav {
+    display: flex;
+    justify-content: space-between ;
+    list-style: none;
+    width: 400px;
+    margin-left: 30px;
+}
+
+nav.nav li a {
+    color: rgb(101, 53, 53);
+    font-size: 20px;
+}
+
+/* Intro-texte */
+
+.intro-text {
+    max-width: 900px;
+    margin: 40px auto 20px auto;
+    text-align: center;
+    font-family:'Josefin', cursive;
+    padding: 20px;
+    font-size: 20px;
+    line-height: 1.5;
+    color: rgb(101, 53, 53);
+    border-radius: 10px;
+    padding: 20px;
+
+}
+
+
+/* Localisation split texte et image */
+
+.localisation-split-section {
+    padding: 30px 50px;
+}
+
+.localisation-split {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.localisation-split-left {
+    flex: 1;
+}
+
+.localisation-split-title {
+    font-size: 25px;
+    font-family:'Josefin', cursive;
+    color: rgb(101, 53, 53);
+    margin-bottom: 15px;
+}
+
+
+.localisation-split-texte p{
+    margin-bottom: 10px;
+    font-size: 20px;
+    line-height: 1.4;
+
+}
+
+.localisation-list p {
+    line-height: 1;
+    margin: 0;
+    font-size: 20px;
+}
+
+.localisation-list p + p {
+    margin-top: 6px;
+}
+
+
+.localisation-split-image {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex-shrink: 0;
+}
+
+
+.localisation-split-image figure {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    width: 400px;
+}
+
+.localisation-split-image figcaption {
+    font-size: 12px;
+    text-align: center;
+    width: 100%;
+    word-wrap: break-word;
+    font-family:'Josefin', cursive;
+}
+
+
+.localisation-split-image video,
+.localisation-split-image img{
+    width: 400px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Nouvelle partie - intro des espèces */
+.second-texte {
+    text-align: center;        
+    margin: 50px auto;
+    max-width: 800px;          
+    font-size: 20px;           
+    line-height: 1.4;
+    color: rgb(101, 53, 53);
+}
+
+.second-texte-images {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.rapport-image {
+    width: 850px;
+    height: auto;
+    border-radius: 10px;
+}
